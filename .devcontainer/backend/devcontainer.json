@@ -1,0 +1,23 @@
+{
+    "name": "news-and-english-backend",
+    "dockerComposeFile": [
+      "../../.infra/docker/docker-compose.yaml",
+      "../docker-compose.devcontainer.yaml"
+    ],
+    "service": "backend",
+    "runServices": ["backend", "frontend"],
+    "workspaceFolder": "/workspace/backend",
+    "shutdownAction": "none",
+    "customizations": {
+      "vscode": {
+        "extensions": [
+          "ms-python.python",
+          "ms-python.vscode-pylance",
+          "charliermarsh.ruff"
+        ],
+        "settings": {
+          "python.defaultInterpreterPath": "/usr/local/bin/python"
+        }
+      }
+    }
+  }

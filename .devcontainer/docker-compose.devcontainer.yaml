@@ -1,0 +1,16 @@
+services:
+  backend:
+    volumes:
+      - ../../:/workspace
+    working_dir: /workspace/backend
+    command: sleep infinity
+
+  frontend:
+    volumes:
+      - ../../:/workspace
+      - frontend_node_modules:/workspace/frontend/node_modules
+    working_dir: /workspace/frontend
+    command: sleep infinity
+
+volumes:
+  frontend_node_modules:

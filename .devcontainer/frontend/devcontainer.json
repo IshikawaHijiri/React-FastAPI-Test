@@ -1,0 +1,20 @@
+{
+    "name": "news-and-english-frontend",
+    "dockerComposeFile": [
+      "../../.infra/docker/docker-compose.yaml",
+      "../docker-compose.devcontainer.yaml"
+    ],
+    "service": "frontend",
+    "runServices": ["backend", "frontend"],
+    "workspaceFolder": "/workspace/frontend",
+    "shutdownAction": "none",
+    "customizations": {
+      "vscode": {
+        "extensions": [
+          "dbaeumer.vscode-eslint",
+          "esbenp.prettier-vscode",
+          "bradlc.vscode-tailwindcss"
+        ]
+      }
+    }
+  }

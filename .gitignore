@@ -1,0 +1,32 @@
+# infra, IaC
+.infra/.env
+
+# frontend
+frontend/node_modules
+frontend/dist
+frontend/dist-ssr
+frontend/*.local
+frontend/logs
+frontend/*.log
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
+
+# backend
+backend/__pycache__
+backend/alembic/__pycache__
+backend/alembic/versions/__pycache__
+
+# vs-code, etc
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+task.md
