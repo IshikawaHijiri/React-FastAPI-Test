@@ -5,3 +5,5 @@ alembic
 psycopg[binary]
 pydantic
 pydantic-settings
+bcrypt
+PyJWT

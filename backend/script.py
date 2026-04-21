@@ -7,8 +7,8 @@ def main() -> None:
     db = SessionLocal()
     try:
         note = Note(
-            title="sample text 2.",
-            body="sample text 2. sample text 2. sample text 2. sample text 2.",
+            title="sample text 3.",
+            body="sample text 3. sample text 3. sample text 3. sample text 3.",
         )
         db.add(note)
         db.commit()
