@@ -3,7 +3,6 @@ services:
     build:
       context: ../../backend
       dockerfile: ../.infra/docker/python/Dockerfile
-    container_name: news_and_english_backend
     ports:
       - "8000:8000"
     volumes:
@@ -15,7 +14,6 @@ services:
     build:
       context: ../../frontend
       dockerfile: ../.infra/docker/node/Dockerfile
-    container_name: news_and_english_frontend
     ports:
       - "5173:5173"
     volumes:

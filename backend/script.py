@@ -8,7 +8,7 @@ def main() -> None:
     try:
         note = Note(
             title="sample text 3.",
-            body="sample text 3. sample text 3. sample text 3. sample text 3.",
+            body="sample text 3. sample text 3. sample text 3. ",
         )
         db.add(note)
         db.commit()
